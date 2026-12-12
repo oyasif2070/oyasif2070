@@ -11,27 +11,16 @@
 
 ---
 
+
+
 ## 01 / About Me
 
-```python
-class Developer:
-    def __init__(self):
-        self.name = "Primal"
-        self.username = "oyasif2070"
-        self.language = "Python"
-        self.role = "Student"
-        self.goal = "Software Developer"
-
-    def motivation(self):
-        return "Learn, Build, Evolve"
-```
-
-- Currently learning Python
-- Exploring Software Development
-- Improving Problem-Solving Skills
-- Building My Programming Journey
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2000&pause=500&color=39FF14&multiline=true&repeat=true&width=650&height=200&lines=%24+whoami;Name+%3A+Primal;Username+%3A+oyasif2070;Language+%3A+Python;Role+%3A+Student;Mission+%3A+Learn%2C+Build%2C+Evolve" alt="Animated Terminal"/>
+</p>
 
 ---
+
 
 ## 02 / Tech Stack
 
