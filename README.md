@@ -15,16 +15,11 @@
 ## ✦ Cosmic Terminal
 
 <p align="center">
-  <img src="./cosmic-terminal.svg" width="100%" alt="Galaxy"/>
-</p>
-
-## ✦ About Me
-
-<p align="center">
-  <img src="./cosmic-terminal-full-typing.gif" width="100%" alt="Animated Identity"/>
+  <img src="./cosmic-terminal-full-typing.gif" width="100%" alt="Cosmic Terminal"/>
 </p>
 
 ---
+
 
 
 ## 02 / Tech Stack
