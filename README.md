@@ -48,33 +48,17 @@
 
 ---
 
-## 04 / Contribution Graph
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=oyasif2070&theme=tokyo-night&hide_border=true"/>
 
----
-
-## 05 / Current Goals
-
-- [ ] Master Python
-- [ ] Build Real-World Projects
-- [ ] Learn Data Structures and Algorithms
-- [ ] Contribute to Open Source
-- [ ] Become a Software Developer
-
----
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&color=00D9FF&center=true&vCenter=true&width=500&lines=Learn.+Build.+Evolve.;The+Journey+Has+Just+Begun."/>
-</p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:005F99,100:00D9FF&height=120&section=footer"/>
 
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&color=00D9FF&center=true&vCenter=true&width=500&lines=Learn.+Build.+Evolve.;The+Journey+Has+Just+Begun."/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&color=00D9FF&center=true&vCenter=true&width=500&lines=;"/>
 </p>
 
-<!-- Animated Footer -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:005F99,100:00D9FF&height=120&"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:005F99,100:00D9FF&height=120&section=footer"/>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&color=00D9FF&center=true&vCenter=true&width=500&lines=;"/>
+</p>
